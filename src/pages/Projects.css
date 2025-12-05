@@ -1,0 +1,119 @@
+/* ========== PROJECTS PAGE ========== */
+
+.projects-section {
+  width: 100vw;
+  height: 100vh;
+
+  background: radial-gradient(
+      circle at center,
+      rgba(35, 28, 20, 0.55) 0%,
+      rgba(8, 8, 8, 0.95) 75%,
+      black 100%
+    ),
+    #000;
+
+  color: #e5c887;
+  font-family: "Cormorant Garamond", serif;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------- CENTER WRAPPER BETWEEN ARROWS -------- */
+.projects-wrapper {
+  width: 100%;
+  max-width: 850px;
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 50px;
+  padding: 20px 0;
+}
+
+/* ------- TITLE (Ancient Elegant Forged Style) ------- */
+.projects-title {
+  font-size: 3.4rem;
+  letter-spacing: 5px;
+  font-weight: 600;
+  text-align: center;
+
+  color: #eadfc7;
+  margin-bottom: 5px;
+
+  text-shadow:
+    0 0 2px rgba(255, 255, 255, 0.25),
+    0 0 6px rgba(180, 140, 90, 0.18),
+    0 0 12px rgba(120, 90, 50, 0.10);
+}
+
+/* ------- EACH PROJECT ------- */
+.project-block {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+}
+
+/* ------- PROJECT NAME (Forged like Skills headers) ------- */
+.project-name {
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  color: #e8d6a3;
+
+  margin-bottom: 8px;
+
+  text-shadow:
+    0 0 1px rgba(255, 240, 200, 0.25),
+    0 0 4px rgba(160, 120, 70, 0.15);
+}
+
+/* ------- DESCRIPTION (Matched to Skills Style) ------- */
+.project-desc {
+  width: 85%;
+  margin: 0 auto 20px auto;
+
+  color: #d9ccb0;
+  font-size: 1.15rem;
+  line-height: 1.9rem;
+
+  text-shadow:
+    0 0 1px rgba(255, 240, 200, 0.12),
+    0 0 3px rgba(160, 130, 100, 0.09);
+
+  opacity: 0.92;
+}
+
+/* ------- "CLICK HERE" BUTTON ------- */
+.project-link {
+  display: inline-block;
+  padding: 8px 22px;
+
+  border: 1px solid #e5c887bb;
+  border-radius: 6px;
+
+  color: #e5c887;
+  text-decoration: none;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+
+  background: rgba(255, 230, 180, 0.03);
+
+  transition: 0.25s ease;
+}
+
+.project-link:hover {
+  background: rgba(229, 200, 135, 0.15);
+  border-color: #e5c887;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,26 @@
+.scroll-arrow {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2.4rem;
+  color: #f8e9b5;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  z-index: 100;
+}
+
+.arrow-up {
+  top: 35px;
+}
+
+.arrow-down {
+  bottom: 35px;
+}
+
+.scroll-arrow:hover {
+  color: #ffe7b5;
+  transform: translateX(-50%) scale(1.15);
+  text-shadow: 0 0 8px rgba(255, 220, 170, 0.5);
+}
